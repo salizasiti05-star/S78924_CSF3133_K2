@@ -1,0 +1,206 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Fixed vertical side navigation */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100%;
+    background-color: #145a32;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.sidebar h2 {
+    color: white;
+    font-size: 22px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 5px;
+}
+
+/* Smooth hover effect */
+.sidebar a:hover {
+    background-color: #2ecc71;
+    color: black;
+}
+
+/* Main content */
+.main-content {
+    margin-left: 200px;
+    padding: 20px;
+}
+
+/* Banner section */
+.banner {
+    position: relative;
+    width: 100%;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Banner title on top of image */
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px 25px;
+    border-radius: 8px;
+}
+
+/* Section styling */
+section {
+    margin-top: 35px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #145a32;
+}
+
+/* Slideshow styling */
+.slideshow {
+    width: 100%;
+    text-align: center;
+}
+
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.slide h3 {
+    color: #145a32;
+}
+
+/* Registration progress bar */
+.progress-container {
+    width: 100%;
+    height: 30px;
+    background-color: #e0e0e0;
+    border-radius: 20px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #4caf50;
+    text-align: center;
+    line-height: 30px;
+    color: white;
+    font-weight: bold;
+    transition: width 0.4s ease;
+}
+
+/* Buttons */
+button {
+    padding: 12px 20px;
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #145a32;
+}
+
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+/* Registration message */
+#message {
+    font-weight: bold;
+    color: #c0392b;
+}
+
+/* FAQ styling */
+.collapsible {
+    width: 100%;
+    text-align: left;
+    font-size: 16px;
+    background-color: #145a32;
+    margin: 5px 0;
+}
+
+.collapsible:hover {
+    background-color: #2ecc71;
+}
+
+.content {
+    display: none;
+    padding: 10px 15px;
+    background-color: #eafaf1;
+    border-left: 4px solid #2ecc71;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #145a32;
+    color: white;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 700px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar a {
+        display: inline-block;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .banner-text {
+        font-size: 20px;
+    }
+}

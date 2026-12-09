@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+
+    <!-- Errors found and corrected from original code:
+         Error 1 (Line 8): Banner position was static. Changed to relative.
+         Error 2 (Line 9): Banner text positioning needed a relative parent.
+         Error 3 (Line 12): Banner text background needs transparency.
+         Error 4 (Line 38): Slideshow class name was incorrect.
+         Error 5 (Line 39-45): Slideshow index handling needed correction.
+         Error 6 (Line 53-54): Progress bar width needed percentage (%).
+         Error 7 (Line 51-56): Join button needed registration limit handling.
+         Error 8 (Line 58-66): Only one FAQ button was selected.
+         Error 9: FAQ buttons needed independent click events.
+    -->
+
+    <!-- Fixed side navigation -->
+    <nav class="sidebar">
+        <h2>EcoKampus</h2>
+        <a href="#home">Home</a>
+        <a href="#slideshow">Activities</a>
+        <a href="#progress">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main content -->
+    <main class="main-content">
+
+        <!-- Banner section -->
+        <section id="home">
+            <div class="banner">
+                <img src="banner.jpg" alt="Student cleaning the beach">
+                <h1 class="banner-text">
+                    Join EcoKampus Volunteer Day!
+                </h1>
+            </div>
+        </section>
+
+        <!-- Slideshow section -->
+        <section id="slideshow">
+            <h2>Volunteer Activities</h2>
+
+            <div class="slideshow">
+                <div class="slide">
+                    <img src="photo1.jpg" alt="Beach cleaning">
+                    <h3>Beach Cleaning</h3>
+                </div>
+
+                <div class="slide">
+                    <img src="photo2.jpg" alt="Tree planting">
+                    <h3>Tree Planting</h3>
+                </div>
+
+                <div class="slide">
+                    <img src="photo3.jpg" alt="Recycling booth">
+                    <h3>Recycling Booth</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration progress section -->
+        <section id="progress">
+            <h2>Volunteer Registration Progress</h2>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">
+                    <span id="percentage">0%</span>
+                </div>
+            </div>
+
+            <button id="join">Join as Volunteer</button>
+            <button id="reset">Reset</button>
+
+            <p id="message"></p>
+        </section>
+
+        <!-- FAQ section -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <button class="collapsible">
+                    Who can join?
+                </button>
+                <div class="content">
+                    <p>All UMT students are welcome to join.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="collapsible">
+                    What should I bring?
+                </button>
+                <div class="content">
+                    <p>Please bring water, gloves and comfortable clothing.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="collapsible">
+                    Is registration free?
+                </button>
+                <div class="content">
+                    <p>Yes! Registration is completely free for all students.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>EcoKampus Volunteer Day &copy; 2026</p>
+        </footer>
+
+    </main>
+
+    <!-- Link external JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+
+</body>
+</html>
