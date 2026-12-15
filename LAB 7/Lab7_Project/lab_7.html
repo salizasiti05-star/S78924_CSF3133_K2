@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Trails | Travel Blog</title>
+    <link rel="stylesheet" href="lab7.css">
+    <!-- Font Awesome untuk ikon media sosial -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- 6. Progress Bar (Scroll / Page Reading Progress di bahagian atas) -->
+    <div class="top-progress-container">
+        <div class="top-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- 3. Side Navigation -->
+    <nav class="side-nav" id="sideNav">
+        <a href="#home" title="Home"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="#newsletter" title="Join Club"><i class="fas fa-user-plus"></i><span>Join Club</span></a>
+        <a href="#destinations" title="Destinations"><i class="fas fa-images"></i><span>Gallery</span></a>
+        <a href="#author" title="Author"><i class="fas fa-id-card"></i><span>Author</span></a>
+        <a href="#goals" title="Travel Goals"><i class="fas fa-tasks"></i><span>Goals</span></a>
+        <a href="#faq" title="Travel Tips"><i class="fas fa-question-circle"></i><span>FAQ</span></a>
+    </nav>
+
+    <main class="main-content">
+        <!-- 1. Transparent Image Text -->
+        <header id="home" class="hero-section">
+            <div class="hero-overlay">
+                <h1>The Solo Hijabi Travel Blog</h1>
+                <p>Exploring hidden gems, coastal escapes, and cultural wonders across Southeast Asia.</p>
+                <a href="#destinations" class="hero-btn">Explore Stories</a>
+            </div>
+        </header>
+
+        <!-- 2. Form on Image -->
+        <section id="newsletter" class="form-bg-section">
+            <div class="form-container">
+                <h2>Join the Travel Club</h2>
+                <p>Sign up to receive weekly itinerary guides and secret travel deals.</p>
+                <form id="signupForm">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" placeholder="Enter your name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Create a password" required>
+
+                    <button type="submit" class="btn-submit">Sign Up Now</button>
+                    <p id="formMessage" class="form-feedback"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="destinations" class="section-block">
+            <h2 class="section-title">Featured Destinations</h2>
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="kuala_lumpur.jpg" alt="Kuala Lumpur Skyline">
+                    <div class="slide-caption">Kuala Lumpur, Malaysia — Vibrant City Lights & Heritage</div>
+                </div>
+                <div class="mySlides fade">
+                    <img src="ubudbali.png" alt="Bali Rice Terraces">
+                    <div class="slide-caption">Ubud, Bali — Lush Green Terraces & Tranquil Retreats</div>
+                </div>
+                <div class="mySlides fade">
+                    <img src="chiang_mai.jpg" alt="Thailand Temple">
+                    <div class="slide-caption">Chiang Mai, Thailand — Ancient Temples & Mountain Mist</div>
+                </div>
+                <div class="mySlides fade">
+                    <img src="japan.jpg" alt="Japan city">
+                    <div class="slide-caption">Tokyo, Japan — Tokyo Dome City</div>
+                </div>
+                <div class="mySlides fade">
+                    <img src="tembok.jpg" alt="China Bridge">
+                    <div class="slide-caption">Beijing, China — Tembok Besar Beijing </div>
+                </div>
+                <div class="mySlides fade">
+                    <img src="Gyeongbokgung-Palace-in-Seoul-South-Korea.jpg" alt="Korea">
+                    <div class="slide-caption">Seoul, Korea — Gyeongbokgung Palace in Seoul, South Korea</div>
+            </div>
+            <div class="mySlides fade">
+                    <img src="seoul_.jpg" alt="Korea">
+                    <div class="slide-caption">Seoul, Korea — Perched on a hill, Bukchon Hanok Village overlooks modern downtown Seoul </div>
+            <div class="dots-container">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card & 6. Progress Bar (Travel Bucket List Progress) -->
+        <section id="author" class="section-block split-grid">
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <img src="profile.jpg" alt="Travel Blogger" class="profile-img">
+                <h3>Siti Saliza</h3>
+                <p class="profile-role">Solo Backpacker & Travel Writer</p>
+                <p class="profile-desc">Documenting budget-friendly adventures, local street food, and island hopping stories since 2024.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="X Twitter"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <!-- Progress Bars (Project / Travel Goals Completion) -->
+            <div id="goals" class="goals-card">
+                <h3>2026 Travel Bucket List Progress</h3>
+                <p>Track my regional exploration milestones this year:</p>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>East Coast Islands (Malaysia)</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" data-width="90%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>Indonesian Archipelago</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" data-width="75%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>Indochina Rail Trail</span>
+                        <span>50%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" data-width="50%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Collapsible Section (Travel FAQs) -->
+        <section id="faq" class="section-block">
+            <h2 class="section-title">Travel Tips & FAQs</h2>
+
+            <button type="button" class="collapsible">What is the best time to visit Terengganu islands?</button>
+            <div class="collapsible-content">
+                <p>The best season is between March and October when the sea is calm and sunny. Most resorts close between November and February due to the monsoon season.</p>
+            </div>
+
+            <button type="button" class="collapsible">How do I pack light for a 7-day tropical trip?</button>
+            <div class="collapsible-content">
+                <p>Stick to breathable cotton or linen outfits, use packing cubes, bring a microfiber towel, and pack reef-safe sunscreen in travel-sized bottles.</p>
+            </div>
+
+            <button type="button" class="collapsible">Do you offer custom itinerary planning?</button>
+            <div class="collapsible-content">
+                <p>Yes! Members of the Wanderlust Travel Club get access to downloadable PDF itineraries and budget spreadsheets tailored to solo and group travelers.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Solo Hijabi Travel Blog. All rights reserved.</p>
+    </footer>
+
+    <script src="lab7.js"></script>
+</body>
+</html>
