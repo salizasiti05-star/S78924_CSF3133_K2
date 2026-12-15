@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- Side Navigation Bar (Fixed on the left) -->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Content Wrapper (Prevent overlap with side navigation) -->
+    <div class="main-content">
+
+        <!-- Hero Section: Full-width Banner with Transparent Image Text -->
+        <header class="hero-container">
+            <img src="senarobik.jpg" alt="KampusFit Club Banner" class="hero-image">
+            <div class="hero-overlay">
+                <h1>KampusFit</h1>
+                <p>Stronger Campus, Healthier You &mdash; Join the Fitness Movement!</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="section-container">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is the official student fitness and wellness club dedicated to helping university students stay active, build strength, and relieve academic stress. Whether you are a beginner or an experienced athlete, our supportive community offers structured workouts, group challenges, and nutrition guidance tailored for campus life.
+            </p>
+        </section>
+
+        <!-- Coach Section with Profile Card -->
+        <section id="coach" class="section-container bg-light">
+            <h2>Meet Your Coach</h2>
+            <div class="profile-card">
+                <img src="coach.jpg" alt="Head Coach Portrait" class="profile-img">
+                <h3>Coach Koga Yudai</h3>
+                <p class="coach-title">Certified Strength &amp; Conditioning Specialist</p>
+                <p class="coach-desc">
+                    With over 6 years of experience training university athletes and beginners, Coach Yudai focuses on sustainable fitness, proper form, and high-energy group sessions.
+                </p>
+                <!-- Social Media Links -->
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+                <button type="button" class="contact-btn" onclick="window.location.href='#join'">Contact</button>
+            </div>
+        </section>
+
+        <!-- Join Section: Form on Image with Progress Bar -->
+        <section id="join" class="join-section">
+            <div class="form-wrapper">
+                <h2>Join KampusFit Today</h2>
+
+                <!-- Progress Bar Container -->
+                <div class="progress-container">
+                    <div class="progress-bar-bg">
+                        <div id="progressBar" class="progress-bar-fill"></div>
+                    </div>
+                    <p id="progressText" class="progress-text">0%</p>
+                </div>
+
+                <!-- Membership Sign-up Form -->
+                <form id="membershipForm" action="#" method="post">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" class="form-field" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" class="form-field" placeholder="Enter your student email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="form-field" placeholder="e.g. 012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" class="form-field" required>
+                        <option value="">-- Select an Activity --</option>
+                        <option value="cardio">Cardio &amp; HIIT</option>
+                        <option value="strength">Strength Training</option>
+                        <option value="yoga">Yoga &amp; Mobility</option>
+                        <option value="running">Campus Running Club</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Sign Up Now</button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
