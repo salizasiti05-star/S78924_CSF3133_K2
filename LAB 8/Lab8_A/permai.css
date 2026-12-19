@@ -1,0 +1,151 @@
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--bs-body-color);
+  font-family: var(--bs-body-font-family);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Navbar & Footer */
+.site-navbar,
+.site-footer {
+  background-color: var(--brand-dark);
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+}
+
+.footer-link:hover,
+.footer-link:focus {
+  color: var(--brand-accent);
+  text-decoration: underline;
+}
+
+/* Branded Buttons & Badges */
+.btn-brand-accent {
+  background-color: var(--brand-accent);
+  border: 1px solid transparent;
+  color: #1A2429;
+}
+
+.btn-brand-accent:hover,
+.btn-brand-accent:focus
+.btn-brand-accent:focus-visible{
+  background-color: #E0A232;
+  border-color: #E0A232;
+  color: #1A2429;
+}
+
+.badge-accent {
+  background-color: var(--brand-accent);
+  color: #1A2429;
+}
+
+/* Hero Carousel */
+#heroCarousel .carousel-item {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+#heroCarousel .hero-slide {
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 64px 20px;
+}
+
+.hero-slide-1 {
+ background-image:
+    linear-gradient(135deg, rgba(11, 60, 73, 0.72), rgba(14, 116, 144, 0.65)),
+    url("china.jpg");
+}
+
+.hero-slide-2 {
+  background-image:
+    linear-gradient(135deg, rgba(14, 116, 144, 0.72), rgba(11, 60, 73, 0.70)),
+    url("ganu.jpg");
+}
+
+.hero-slide-3 {
+  background-image:
+    linear-gradient(135deg, rgba(11, 60, 73, 0.72), rgba(242, 181, 68, 0.25)),
+    url("makan.png");
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.hero-content .lead {
+  max-width: 600px;
+}
+
+/* Section Styling */
+.section-heading {
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.section-underline {
+  width: 56px;
+  height: 3px;
+  background-color: var(--brand-accent);
+}
+
+.sand-section {
+  background-color: var(--brand-sand);
+}
+
+.about-artwork {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Room Cards */
+.room-card {
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.room-img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  display: block;
+}
+
+.faq-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
